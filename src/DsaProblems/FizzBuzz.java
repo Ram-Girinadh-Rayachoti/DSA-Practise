@@ -1,11 +1,11 @@
-package DSAEasy;
+package DsaProblems;
 
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
 public class FizzBuzz {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         int input = 15;
         String[] result = new String[input];
         for(int i = 1; i <= input; i++){

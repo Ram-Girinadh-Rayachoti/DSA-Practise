@@ -1,9 +1,9 @@
-package JavaPrograms;
+package DsaProblems;
 
 import java.util.Arrays;
 
 public class MaxMeetings {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         int [][]input = {{0,6}, {1,3}, {3,7}, {4,5}, {5,8}, {6,7}, {7,9}, {8,9}};
 //        Given start/end times and one room, accept meeting requests such that maximum meetings can be accommodated.
         Arrays.sort(input, (a,b)->Integer.compare(a[1],b[1]));

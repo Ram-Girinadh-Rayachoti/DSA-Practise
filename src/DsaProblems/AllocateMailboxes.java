@@ -1,9 +1,9 @@
-package DSAHard;
+package DsaProblems;
 
 import java.util.Arrays;
 
 public class AllocateMailboxes {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         int[] houses = {1, 4, 8, 10, 20};
         int k = 3;
         System.out.println(minDistance(houses,k));
@@ -28,13 +28,9 @@ public class AllocateMailboxes {
 
                 int mid = (i + j) / 2;
 
-                int leftCost =
-                        houses[mid] * (mid - i)
-                                - (prefix[mid] - prefix[i]);
+                int leftCost = houses[mid] * (mid - i) - (prefix[mid] - prefix[i]);
 
-                int rightCost =
-                        (prefix[j + 1] - prefix[mid + 1])
-                                - houses[mid] * (j - mid);
+                int rightCost = (prefix[j + 1] - prefix[mid + 1]) - houses[mid] * (j - mid);
 
                 cost[i][j] = leftCost + rightCost;
             }
@@ -58,10 +54,7 @@ public class AllocateMailboxes {
                         continue;
                     }
 
-                    dp[i][m] = Math.min(
-                            dp[i][m],
-                            dp[j][m - 1] + cost[j][i - 1]
-                    );
+                    dp[i][m] = Math.min(dp[i][m], dp[j][m - 1] + cost[j][i - 1]);
                 }
             }
         }

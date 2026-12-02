@@ -1,4 +1,4 @@
-package codingQuestions;
+package DsaProblems;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Map;
 
 public class PartitionLabels {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         System.out.println(partition("ababbacaaxyxyxzzxyzdefgegdehjikjljkl")); // [ababbacaa, defgegde, hjikjljkl]
     }
 

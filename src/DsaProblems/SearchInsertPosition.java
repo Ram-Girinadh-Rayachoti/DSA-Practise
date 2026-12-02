@@ -1,4 +1,4 @@
-package JavaPrograms.binaryseach;
+package DsaProblems;
 
 // LeetCode 35 - Search Insert Position (Easy)
 public class SearchInsertPosition {

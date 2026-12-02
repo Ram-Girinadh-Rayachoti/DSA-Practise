@@ -1,4 +1,4 @@
-package JavaPrograms.binaryseach;
+package DsaProblems;
 
 // LeetCode 410 - Split Array Largest Sum (Hard)
 public class SplitArrayLargestSum {

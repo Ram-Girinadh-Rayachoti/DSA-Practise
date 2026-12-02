@@ -1,7 +1,7 @@
-package codingQuestions;
+package DsaProblems;
 
 public class FirstNonRepeatingCharacter {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         String str = "geeksforgeeks";
         System.out.println(firstUnique(str));
     }

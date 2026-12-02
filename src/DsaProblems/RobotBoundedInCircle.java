@@ -1,7 +1,7 @@
-package DSAMedium;
+package DsaProblems;
 
 public class RobotBoundedInCircle {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         String instructions = "GGLLGG";
         System.out.println(isRobotBounded(instructions));
     }

@@ -1,10 +1,10 @@
-package codingQuestions;
+package DsaProblems;
 
 import java.util.HashMap;
 import java.util.Map;
 
 public class BestAverageGrade {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         String[][] input1 = {{"Bobby", "87"}, {"Charles", "100"}, {"Eric", "64"}, {"Charles", "22"}};
         System.out.println(bestAverageGrade(input1)); // 87
 

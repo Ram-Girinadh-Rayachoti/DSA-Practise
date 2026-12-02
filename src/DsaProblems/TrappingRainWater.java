@@ -1,7 +1,7 @@
-package JavaPrograms;
+package DsaProblems;
 
 public class TrappingRainWater {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         int[] arr = {4, 2, 0, 3, 2, 5};
         int water = trap(arr);
         System.out.println("Trapped water is : "+water);

@@ -1,4 +1,4 @@
-package JavaPrograms.binaryseach;
+package DsaProblems;
 
 // LeetCode 4 - Median of Two Sorted Arrays (Hard)
 public class MedianOfTwoSortedArrays {

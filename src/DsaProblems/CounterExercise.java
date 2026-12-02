@@ -1,4 +1,4 @@
-package JavaPrograms;
+package DsaProblems;
 
 
 import java.util.concurrent.*;

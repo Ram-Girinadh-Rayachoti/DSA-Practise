@@ -1,4 +1,4 @@
-package JavaPrograms.binaryseach;
+package DsaProblems;
 
 // LeetCode 704 - Binary Search (Easy)
 public class BinarySearch {

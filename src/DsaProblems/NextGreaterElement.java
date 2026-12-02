@@ -1,11 +1,11 @@
-package codingQuestions;
+package DsaProblems;
 
 import java.sql.SQLOutput;
 import java.util.Arrays;
 import java.util.Stack;
 
 public class NextGreaterElement {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         int[] input = {5,10,6,8,6};
         int[] output = nextGreaterElement(input);
         System.out.println(Arrays.toString(output));

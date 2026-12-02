@@ -1,7 +1,7 @@
-package codingQuestions;
+package DsaProblems;
 
 public class SecondSmallestElement {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         System.out.println(secondSmallest(new int[]{-1, 0, 1, -2, 2})); // -1
         System.out.println(secondSmallest(new int[]{5, 5, 7}));         // 5
         System.out.println(secondSmallest(new int[]{3}));               // 0

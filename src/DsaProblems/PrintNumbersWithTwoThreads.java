@@ -1,4 +1,4 @@
-package codingQuestions;
+package DsaProblems;
 
 public class PrintNumbersWithTwoThreads {
     static int counter = 1;

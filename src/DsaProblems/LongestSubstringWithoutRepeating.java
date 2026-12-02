@@ -1,11 +1,11 @@
-package codingQuestions;
+package DsaProblems;
 
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
 public class LongestSubstringWithoutRepeating {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         System.out.println(longestSubstring("abcdabbe")); // abcd
         System.out.println(longestSubstring("abcabcbb")); // abc
         System.out.println(longestSubstring("bbbbb"));    // b

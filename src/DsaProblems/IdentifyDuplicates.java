@@ -1,11 +1,11 @@
-package JavaStreams;
+package DsaProblems;
 
 import java.util.*;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
 public class IdentifyDuplicates {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         int[] arr = {1,2,3,4,2,3,5,6,4,2,3,4,5,6,2};
         uniqueDuplicates(arr);
         duplicates(arr);

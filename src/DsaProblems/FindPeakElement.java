@@ -1,4 +1,4 @@
-package JavaPrograms.binaryseach;
+package DsaProblems;
 
 // LeetCode 162 - Find Peak Element (Medium)
 public class FindPeakElement {

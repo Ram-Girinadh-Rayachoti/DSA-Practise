@@ -1,9 +1,9 @@
-package DSAMedium;
+package DsaProblems;
 
 import java.util.*;
 
 public class FindOriginalArrayFromDoubledArray {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         int[] input = {1,3,4,2,6,8};
         System.out.println(Arrays.toString(findOriginalArray(input)));
     }

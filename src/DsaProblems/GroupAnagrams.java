@@ -1,4 +1,4 @@
-package codingQuestions;
+package DsaProblems;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -9,7 +9,7 @@ import java.util.List;
 import java.util.Map;
 
 public class GroupAnagrams {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         String[] input = {"eat", "tea", "ate", "nat", "bat", "tan"};
         System.out.println(groupAnagrams(input)); // [[bat], [nat, tan], [ate, eat, tea]]
     }

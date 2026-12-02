@@ -1,4 +1,4 @@
-package JavaPrograms.binaryseach;
+package DsaProblems;
 
 // LeetCode 69 - Sqrt(x) (Easy)
 public class SqrtX {

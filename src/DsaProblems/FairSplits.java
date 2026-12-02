@@ -1,7 +1,7 @@
-package JavaPrograms;
+package DsaProblems;
 
 public class FairSplits {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         int[] A = {0,-1,4,0,3};
         int[] B = {-1,4,0,0,3};
         System.out.println(fairSplits(A, B));

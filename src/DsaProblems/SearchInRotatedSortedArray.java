@@ -1,4 +1,4 @@
-package JavaPrograms.binaryseach;
+package DsaProblems;
 
 // LeetCode 33 - Search in Rotated Sorted Array (Medium)
 public class SearchInRotatedSortedArray {

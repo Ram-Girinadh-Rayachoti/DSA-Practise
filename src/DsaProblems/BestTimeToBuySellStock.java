@@ -32,15 +32,13 @@ public class BestTimeToBuySellStock {
 
             int currentProfit = prices[i] - minPrice;
 
-            // Update only when profit is strictly greater.
-            // This preserves the earliest pair in case of ties.
+
             if (currentProfit > maxProfit) {
                 maxProfit = currentProfit;
                 buyIndex = minIndex;
                 sellIndex = i;
             }
 
-            // Update minimum price after checking today's sale.
             if (prices[i] < minPrice) {
                 minPrice = prices[i];
                 minIndex = i;
